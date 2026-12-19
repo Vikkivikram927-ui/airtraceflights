@@ -1,0 +1,59 @@
+.map-page {
+  position: relative;
+  width: 100%;
+}
+
+.plane-icon {
+  background: transparent;
+  border: none;
+}
+
+.leaflet-container {
+  z-index: 0;
+}
+
+.map-loading,
+.map-error,
+.map-credit {
+  position: absolute;
+  z-index: 500;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.map-loading {
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #101b2d;
+  color: #b8c5d6;
+  padding: 10px 16px;
+  max-width: 90%;
+  text-align: center;
+}
+
+.map-error {
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #7f1d1d;
+  color: #fff;
+  padding: 10px 16px;
+  max-width: 90%;
+  text-align: center;
+}
+
+.map-credit {
+  bottom: 22px;
+  left: 10px;
+  background: rgba(16, 27, 45, 0.85);
+  color: #b8c5d6;
+  padding: 5px 10px;
+  max-width: 80%;
+}
+
+.map-credit a {
+  color: #60b5ff;
+}
