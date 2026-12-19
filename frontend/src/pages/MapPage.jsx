@@ -11,7 +11,7 @@ import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import Home from "./Home";
 import "leaflet/dist/leaflet.css";
-import "map-styles.css";
+import "./map-styles.css";
 
 const API = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
 
